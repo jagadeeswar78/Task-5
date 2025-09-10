@@ -1,0 +1,22 @@
+l1 = [10, 20, 30, 40, 50]
+l2 = [60, 70, 80, 60]
+
+print(20 in l1)           
+print(100 not in l2)     
+print(l1 + l2)            
+print(l1 * 5)             
+print(l1[2])             
+print(l1[0:2])            
+print(l1[0:4:2])          
+print(len(l1))            
+print(l2.count(60))       
+print(l1.index(30))       
+print(min(l1))            
+print(max(l2))           
+l1.append(100)
+print(l1)                 
+l1.remove(40)
+print(l1)                 
+print(l1.pop(2))         
+l1.clear()
+print(l1)                 
